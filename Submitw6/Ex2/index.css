@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #685959;
+  padding: 15px 25px;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+.nav{
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.nav li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+.menu{
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none; 
+  }
+  .menu{
+    display: block; 
+  }
+}

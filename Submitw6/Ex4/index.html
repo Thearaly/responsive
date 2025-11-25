@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+ .wrapper{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+ } 
+ .content{
+    text-align: center;
+ }
+.small {
+  display: none;
+  background: rgb(212, 87, 87);
+  padding: 20px 30px;
+  color: white;
+  font-size: 30px;
+  border-radius: 5px;
+}
+
+.big {
+  display: inline-block;
+  background: lightgreen;
+  padding: 20px 30px;
+  color: black;
+  font-size: 40px;
+  border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+  .big {
+    display: none;
+  }
+  .small {
+    display: inline-block;
+  }
+
+
+}
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="content">
+        <span class="small">i'm small</span>
+         <span class="big">i'm big</span>
+        </div>
+    </div>
+    <div class="green-background"></div>
+</body>
+</html>
